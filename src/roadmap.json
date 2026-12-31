@@ -1,0 +1,394 @@
+[
+  {
+    "code": "EECS 1001",
+    "title": "Research Directions in Computing",
+    "credits": 1,
+    "needs": [],
+    "note": "",
+    "gpa": false
+  },
+  {
+    "code": "EECS 1012",
+    "title": "Introduction to Computing",
+    "credits": 3,
+    "needs": [],
+    "note": "Check high school or university math requirements.",
+    "gpa": false
+  },
+  {
+    "code": "EECS 1015",
+    "title": "Introduction to Computer Science and Programming",
+    "credits": 3,
+    "needs": [],
+    "note": "Check high school or university math requirements.",
+    "gpa": false
+  },
+  {
+    "code": "EECS 1019",
+    "title": "Discrete Mathematics for Computer Science",
+    "credits": 3,
+    "needs": [
+      [
+        "MATH 1190",
+        "MATH 1200",
+        "MATH 2200"
+      ]
+    ],
+    "note": "Two qualifying 4U math courses may also satisfy this requirement.",
+    "gpa": false
+  },
+  {
+    "code": "EECS 1022",
+    "title": "Introduction to Object Oriented Programming",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 1012",
+        "EECS 1015"
+      ]
+    ],
+    "note": "",
+    "gpa": false
+  },
+  {
+    "code": "MATH 1025",
+    "title": "Applied Linear Algebra",
+    "credits": 3,
+    "needs": [],
+    "note": "Check MHF4U or equivalent.",
+    "gpa": false
+  },
+  {
+    "code": "MATH 1300",
+    "title": "Differential Calculus with Applications",
+    "credits": 3,
+    "needs": [
+      [
+        "MATH 1520"
+      ]
+    ],
+    "note": "MCV4U may also qualify.",
+    "gpa": false
+  },
+  {
+    "code": "MATH 1310",
+    "title": "Integral Calculus with Applications",
+    "credits": 3,
+    "needs": [
+      [
+        "MATH 1300",
+        "MATH 1013"
+      ]
+    ],
+    "note": "",
+    "gpa": false
+  },
+  {
+    "code": "MATH 1090",
+    "title": "Introduction to Logic for Computer Science",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 1019",
+        "MATH 1190",
+        "MATH 1200",
+        "MATH 2200"
+      ]
+    ],
+    "note": "",
+    "gpa": false
+  },
+  {
+    "code": "MATH 2030",
+    "title": "Elementary Probability",
+    "credits": 3,
+    "needs": [
+      [
+        "MATH 1310",
+        "MATH 1014"
+      ]
+    ],
+    "note": "",
+    "gpa": false
+  },
+  {
+    "code": "EECS 2001",
+    "title": "Introduction to the Theory of Computation",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 1022",
+        "EECS 1021",
+        "EECS 1720",
+        "EECS 1030"
+      ],
+      [
+        "EECS 1019",
+        "EECS 1028"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 2021",
+    "title": "Computer Organization",
+    "credits": 4,
+    "needs": [
+      [
+        "EECS 1022",
+        "EECS 1021",
+        "EECS 1720",
+        "EECS 1030"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 2030",
+    "title": "Advanced Object Oriented Programming",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 1022",
+        "EECS 1021",
+        "EECS 1720"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 2031",
+    "title": "Software Tools",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 1022",
+        "EECS 1021",
+        "EECS 1720",
+        "EECS 1030"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 2101",
+    "title": "Fundamentals of Data Structures",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 2030",
+        "EECS 1030"
+      ],
+      [
+        "EECS 1019",
+        "EECS 1028"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 2311",
+    "title": "Software Development Project",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 2030",
+        "EECS 1030"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 3000",
+    "title": "Professional Practice in Computing",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 2030",
+        "EECS 1030"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 3101",
+    "title": "Design and Analysis of Algorithms",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 2101",
+        "EECS 2011"
+      ],
+      [
+        "MATH 1090"
+      ],
+      [
+        "MATH 1310"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 3215",
+    "title": "Embedded Systems",
+    "credits": 4,
+    "needs": [
+      [
+        "EECS 2031"
+      ],
+      [
+        "EECS 3201"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 3221",
+    "title": "Operating System Fundamentals",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 2030",
+        "EECS 1030"
+      ],
+      [
+        "EECS 2021"
+      ],
+      [
+        "EECS 2031",
+        "EECS 2032"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 3311",
+    "title": "Software Design",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 2030",
+        "EECS 1030"
+      ],
+      [
+        "EECS 2101",
+        "EECS 2011"
+      ],
+      [
+        "MATH 1090"
+      ],
+      [
+        "EECS 2031",
+        "EECS 2032"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 3401",
+    "title": "Introduction to Artificial Intelligence and Logic Programming",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 2030",
+        "EECS 1030"
+      ],
+      [
+        "EECS 2101",
+        "EECS 2011"
+      ],
+      [
+        "MATH 1090"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 3404",
+    "title": "Applied Machine Learning",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 2031",
+        "EECS 2032",
+        "EECS 1516"
+      ],
+      [
+        "MATH 1025",
+        "MATH 1021"
+      ]
+    ],
+    "note": "",
+    "gpa": false
+  },
+  {
+    "code": "EECS 3421",
+    "title": "Introduction to Database Systems",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 2030",
+        "EECS 1030"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 3461",
+    "title": "User Interfaces",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 2030",
+        "EECS 1030"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 4313",
+    "title": "Software Engineering Testing",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 2030",
+        "EECS 1030"
+      ],
+      [
+        "EECS 3311"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  },
+  {
+    "code": "EECS 4314",
+    "title": "Advanced Software Engineering",
+    "credits": 3,
+    "needs": [
+      [
+        "EECS 2030",
+        "EECS 1030"
+      ],
+      [
+        "EECS 3311"
+      ]
+    ],
+    "note": "",
+    "gpa": true
+  }
+]

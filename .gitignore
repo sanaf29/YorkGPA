@@ -1,0 +1,10 @@
+node_modules
+dist
+.sites-runtime
+*.local
+.DS_Store
+
+# Keep local exports private
+york-gpa*.json
+backups/
+.env*
