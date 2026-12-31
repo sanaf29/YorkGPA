@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "rows": [
+    {
+      "id": "0",
+      "code": "EECS 3311",
+      "title": "Software Design",
+      "credits": 3,
+      "term": "Fall 2026",
+      "grade": "A",
+      "major": null
+    },
+    {
+      "id": "1",
+      "code": "EECS 3101",
+      "title": "Design and Analysis of Algorithms",
+      "credits": 3,
+      "term": "Fall 2026",
+      "grade": "B+",
+      "major": null
+    },
+    {
+      "id": "2",
+      "code": "EECS 3421",
+      "title": "Introduction to Database Systems",
+      "credits": 3,
+      "term": "Fall 2026",
+      "grade": "A",
+      "major": null
+    },
+    {
+      "id": "3",
+      "code": "MATH 1025",
+      "title": "Applied Linear Algebra",
+      "credits": 3,
+      "term": "Fall 2026",
+      "grade": "B+",
+      "major": null
+    },
+    {
+      "id": "4",
+      "code": "EECS 2001",
+      "title": "Introduction to the Theory of Computation",
+      "credits": 3,
+      "term": "Summer 2026",
+      "grade": "B+",
+      "major": null
+    },
+    {
+      "id": "5",
+      "code": "EECS 2311",
+      "title": "Software Development Project",
+      "credits": 3,
+      "term": "Summer 2026",
+      "grade": "A",
+      "major": null
+    },
+    {
+      "id": "6",
+      "code": "EECS 2101",
+      "title": "Fundamentals of Data Structures",
+      "credits": 3,
+      "term": "Winter 2026",
+      "grade": "B+",
+      "major": null
+    },
+    {
+      "id": "7",
+      "code": "EECS 2021",
+      "title": "Computer Organization",
+      "credits": 4,
+      "term": "Winter 2026",
+      "grade": "B",
+      "major": null
+    },
+    {
+      "id": "8",
+      "code": "MATH 2030",
+      "title": "Elementary Probability",
+      "credits": 3,
+      "term": "Winter 2026",
+      "grade": "A",
+      "major": null
+    },
+    {
+      "id": "9",
+      "code": "EECS 2030",
+      "title": "Advanced Object Oriented Programming",
+      "credits": 3,
+      "term": "Fall 2025",
+      "grade": "A",
+      "major": null
+    },
+    {
+      "id": "10",
+      "code": "EECS 2031",
+      "title": "Software Tools",
+      "credits": 3,
+      "term": "Fall 2025",
+      "grade": "B+",
+      "major": null
+    },
+    {
+      "id": "11",
+      "code": "MATH 1090",
+      "title": "Introduction to Logic for Computer Science",
+      "credits": 3,
+      "term": "Fall 2025",
+      "grade": "B+",
+      "major": null
+    },
+    {
+      "id": "12",
+      "code": "PSYC 1010",
+      "title": "Introduction to Psychology",
+      "credits": 6,
+      "term": "Fall 2025",
+      "grade": "B",
+      "major": null
+    },
+    {
+      "id": "13",
+      "code": "EECS 1022",
+      "title": "Introduction to Object Oriented Programming",
+      "credits": 3,
+      "term": "Winter 2025",
+      "grade": "A",
+      "major": null
+    },
+    {
+      "id": "14",
+      "code": "EECS 1019",
+      "title": "Discrete Mathematics for Computer Science",
+      "credits": 3,
+      "term": "Winter 2025",
+      "grade": "B",
+      "major": null
+    },
+    {
+      "id": "15",
+      "code": "MATH 1310",
+      "title": "Integral Calculus with Applications",
+      "credits": 3,
+      "term": "Winter 2025",
+      "grade": "B",
+      "major": null
+    },
+    {
+      "id": "16",
+      "code": "EECS 1015",
+      "title": "Introduction to Computer Science and Programming",
+      "credits": 3,
+      "term": "Fall 2024",
+      "grade": "B+",
+      "major": null
+    },
+    {
+      "id": "17",
+      "code": "EECS 1001",
+      "title": "Research Directions in Computing",
+      "credits": 1,
+      "term": "Fall 2024",
+      "grade": "P",
+      "major": null
+    },
+    {
+      "id": "18",
+      "code": "MATH 1300",
+      "title": "Differential Calculus with Applications",
+      "credits": 3,
+      "term": "Fall 2024",
+      "grade": "B",
+      "major": null
+    },
+    {
+      "id": "19",
+      "code": "MATH 1025",
+      "title": "Applied Linear Algebra",
+      "credits": 3,
+      "term": "Fall 2024",
+      "grade": "D",
+      "major": null
+    }
+  ],
+  "plan": null,
+  "prefs": {
+    "dept": "EECS",
+    "goal": 7.5,
+    "recent": 7,
+    "window": 60,
+    "total": 120
+  },
+  "sample": true
+}

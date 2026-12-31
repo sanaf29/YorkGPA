@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "rows": [
+    {
+      "id": "0",
+      "code": "EECS 1015",
+      "title": "Introduction to Computer Science and Programming",
+      "credits": 3,
+      "term": "Fall 2026",
+      "grade": "B+",
+      "major": null
+    },
+    {
+      "id": "1",
+      "code": "EECS 1001",
+      "title": "Research Directions in Computing",
+      "credits": 1,
+      "term": "Fall 2026",
+      "grade": "P",
+      "major": null
+    },
+    {
+      "id": "2",
+      "code": "MATH 1300",
+      "title": "Differential Calculus with Applications",
+      "credits": 3,
+      "term": "Fall 2026",
+      "grade": "B",
+      "major": null
+    },
+    {
+      "id": "3",
+      "code": "MATH 1025",
+      "title": "Applied Linear Algebra",
+      "credits": 3,
+      "term": "Fall 2026",
+      "grade": "C+",
+      "major": null
+    },
+    {
+      "id": "4",
+      "code": "ECON 1000",
+      "title": "Introduction to Microeconomics",
+      "credits": 3,
+      "term": "Fall 2026",
+      "grade": "A",
+      "major": null
+    }
+  ],
+  "plan": null,
+  "prefs": {
+    "dept": "EECS",
+    "goal": 7.5,
+    "recent": 7,
+    "window": 60,
+    "total": 120
+  },
+  "sample": true
+}

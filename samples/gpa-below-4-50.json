@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "rows": [
+    {
+      "id": "0",
+      "code": "EECS 1022",
+      "title": "Introduction to Object Oriented Programming",
+      "credits": 3,
+      "term": "Winter 2026",
+      "grade": "D+",
+      "major": null
+    },
+    {
+      "id": "1",
+      "code": "EECS 1019",
+      "title": "Discrete Mathematics for Computer Science",
+      "credits": 3,
+      "term": "Winter 2026",
+      "grade": "D+",
+      "major": null
+    },
+    {
+      "id": "2",
+      "code": "MATH 1310",
+      "title": "Integral Calculus with Applications",
+      "credits": 3,
+      "term": "Winter 2026",
+      "grade": "C",
+      "major": null
+    },
+    {
+      "id": "3",
+      "code": "EECS 1015",
+      "title": "Introduction to Computer Science and Programming",
+      "credits": 3,
+      "term": "Fall 2025",
+      "grade": "C+",
+      "major": null
+    },
+    {
+      "id": "4",
+      "code": "MATH 1300",
+      "title": "Differential Calculus with Applications",
+      "credits": 3,
+      "term": "Fall 2025",
+      "grade": "C",
+      "major": null
+    },
+    {
+      "id": "5",
+      "code": "MATH 1025",
+      "title": "Applied Linear Algebra",
+      "credits": 3,
+      "term": "Fall 2025",
+      "grade": "C+",
+      "major": null
+    },
+    {
+      "id": "6",
+      "code": "ECON 1000",
+      "title": "Introduction to Microeconomics",
+      "credits": 3,
+      "term": "Fall 2025",
+      "grade": "B",
+      "major": null
+    }
+  ],
+  "plan": null,
+  "prefs": {
+    "dept": "EECS",
+    "goal": 7.5,
+    "recent": 7,
+    "window": 60,
+    "total": 120
+  },
+  "sample": true
+}
